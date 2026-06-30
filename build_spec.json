@@ -1,0 +1,20 @@
+{
+  "id": "ChIJvdMSBTqhHBUR7y-oxibiakY",
+  "name": "مجوهرات توفيق وغسان خوري",
+  "arabic_name": "مجوهرات توفيق وغسان خوري",
+  "slug": "khoury-jewellery",
+  "whatsapp": "96265514610",
+  "phone": "+962 6 551 4610",
+  "category": "jewelry store",
+  "silver": false,
+  "address": "Shatt Al-Arab St،، ش. حمزة اللبدي،، عمّان،، Jordan",
+  "rating": 4.2,
+  "reviews": 95,
+  "maps_url": "https://maps.google.com/?cid=5074116586355830767&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "lat": 31.966569999999997,
+  "lng": 35.873889999999996,
+  "map_embed": "https://maps.google.com/maps?q=31.966569999999997,35.873889999999996&z=17&hl=ar&output=embed",
+  "n_photos": 5,
+  "repo": "demo-khoury-jewellery",
+  "demo_url": "https://aro-software.github.io/demo-khoury-jewellery/"
+}
